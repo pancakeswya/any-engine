@@ -1,0 +1,11 @@
+[package]
+name = "any-engine"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.100"
+glow = { version = "0.16.0", features = ["debug_automatic_glGetError"] }
+nalgebra-glm = "0.20.0"
+obj = { git = "https://github.com/pancakeswya/obj-rs.git", version = "0.1.0" }
+sdl3 = { version =  "0.16.1", features = ["image"] }
